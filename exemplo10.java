@@ -12,6 +12,8 @@ public class exemplo10 {
 			String user2 = ler.nextLine();
 			
 			int tamanho = user1.length();
+			System.out.println("tamanho total da frase " + tamanho );
+			
 			System.out.println("digite o numero do carater que deseja obter menor " + tamanho );
 			int posicao = ler.nextInt();
 			
